@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ritesh Raj — Machine Learning & Data</title>
+<meta name="description" content="Explore Ritesh Raj’s Python projects in computer vision, fraud detection and logistics analytics.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;--blue:#244de8;--line:#dcdeda}body{margin:0;background:#fafaf7;color:#13171e;font:17px/1.55 Arial,sans-serif}main,header,footer{width:min(88%,1200px);margin:auto}a{color:inherit;text-decoration:none}header,nav,footer,.actions,.heading,.brand,.meta{display:flex;align-items:center;justify-content:space-between}header{height:88px;border-bottom:1px solid var(--line)}.brand{font-size:21px;font-weight:700;letter-spacing:-1px;gap:11px}.mark{background:var(--blue);color:white;padding:7px 9px;border-radius:9px;letter-spacing:-2px;font-size:18px}nav{gap:36px;font-size:15px}nav a:hover,footer a:hover,.heading a:hover{color:var(--blue)}.pill{border:1px solid #bcbfca;border-radius:100px;padding:10px 21px;font-weight:500}.hero{position:relative;display:flex;align-items:center;min-height:clamp(570px,47vw,675px);isolation:isolate}.copy{width:56%;padding:70px 0}.meta,small{font:12px/1.5 'Courier New',monospace;letter-spacing:1.3px;text-transform:uppercase}.meta{justify-content:start;gap:11px}.dot{width:8px;height:8px;background:#159965;border-radius:50%;box-shadow:0 0 0 4px #d9f2e6;margin-left:4px}h1,h2,h3,p{margin:0}h1{font-size:clamp(76px,8.9vw,126px);letter-spacing:-.084em;line-height:1.06;margin:22px 0 10px -0.05em}span.blue,small{color:var(--blue)}.role{font-size:clamp(23px,2.35vw,35px);letter-spacing:-.05em;font-weight:500}.intro{max-width:492px;color:#535964;margin:19px 0 32px;font-size:18px}.actions{justify-content:start;gap:13px}.actions a{display:flex;align-items:center;gap:16px;font-size:15px;padding:13px 23px}.primary{background:var(--blue);border-color:var(--blue);color:white}.pill:hover{background:#13171e;color:white;border-color:#13171e}.art{position:absolute;width:50%;right:-2%;z-index:-1;aspect-ratio:1;display:grid;place-items:center}canvas{width:100%;height:100%}.block{border-top:1px solid var(--line);padding:60px 0 86px}h2{font-size:clamp(36px,3.7vw,54px);letter-spacing:-.065em;line-height:1.15}.heading{margin-bottom:34px;align-items:baseline}.heading a{font-size:15px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.card{display:block}.thumb{border-radius:16px;overflow:hidden;aspect-ratio:1.65;display:grid;place-items:center;margin-bottom:23px}.thumb svg{width:100%;transition:transform .4s}.card:hover svg{transform:scale(1.06)}.card:hover h3{color:var(--blue)}h3{font-size:24px;letter-spacing:-1px;margin:8px 0}h3 span{float:right;font-weight:400}.card p,.bio p{color:#545966;font-size:16px}.bio{display:grid;grid-template-columns:1fr 1.6fr;gap:30px}.bio p{font-size:19px;margin-bottom:22px}.skills{display:flex;flex-wrap:wrap;gap:8px}.skills span{border:1px solid var(--line);padding:6px 13px;border-radius:8px;font-size:14px}#contact a{color:var(--blue);font-size:clamp(18px,3vw,42px);letter-spacing:-.04em;display:inline-block;margin-top:18px}#contact a:hover{text-decoration:underline}footer{border-top:1px solid var(--line);padding:26px 0;font-size:14px}
+@media(max-width:850px){.grid{grid-template-columns:1fr 1fr}.intro{font-size:16px}.art{right:-4%}nav{gap:20px}.hero{min-height:500px}}
+@media(max-width:700px){header{height:72px}.brand{font-size:17px;gap:7px}.mark{font-size:14px}nav{gap:14px;font-size:13px}nav .pill{padding:6px 10px}.hero{display:block}.copy{width:100%;padding:52px 0 0}.art{position:relative;width:95%;max-width:390px;margin:auto;right:auto}h1{font-size:17.5vw}.role{font-size:5.6vw}.grid,.bio{grid-template-columns:1fr;gap:36px}.actions a{padding:12px 17px;gap:10px;font-size:14px}.heading a{font-size:13px}.heading h2{font-size:7.7vw}.block{padding:42px 0}.bio p{font-size:17px}.meta,small{font-size:11px}.intro{margin:15px 0 24px}}
+@media(max-width:380px){nav a:nth-child(3){display:none}.actions a{padding:10px 13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.thumb svg{transition:none}}
+ 
+.actions{flex-wrap:wrap;gap:9px}.actions a{padding:12px 18px;gap:9px}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);background:#eef1fc;border-radius:18px;padding:30px 0;margin-bottom:56px}
+.strip div{padding:0 28px}.strip div+div{border-left:1px solid #cdd4ed}
+.strip b{display:block;font-size:21px;letter-spacing:-.8px}.strip span,.row p,details p{color:#535964;font-size:16px}
+.feature{background:#121e43;color:white;padding:clamp(24px,4vw,56px);border-radius:20px;margin:54px 0 32px}
+.feature small{color:#acc4ff}.feature h3{font-size:clamp(26px,3vw,41px);line-height:1.15;margin:16px 0 34px;max-width:700px}
+.feature b{color:#c4d5ff}.feature p{font-size:16px;margin-top:8px;color:#edf1ff}
+details,.row{padding:23px 0;border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;font-weight:bold;font-size:20px;letter-spacing:-.6px}
+summary::-webkit-details-marker{display:none}summary:after{content:'+';float:right;color:var(--blue)}details[open] summary:after{content:'−'}
+details p{max-width:730px;margin:12px 0}details a{color:var(--blue)}
+.row h3{font-size:21px;line-height:1.3}.row:first-child{padding-top:0}.row:last-child{border:0}
+#contact{background:#eef1fc;border-radius:20px;padding:5%;margin-bottom:48px}#contact p{margin-top:14px;max-width:590px}
+#contact .actions a{font-size:16px;letter-spacing:0;color:#171b24}#contact .actions a:hover{color:white}
+@media(max-width:900px){.exp{display:none}.strip div{padding:0 14px}.actions a{padding:10px 12px;font-size:14px}}
+@media(max-width:700px){.strip{grid-template-columns:1fr;gap:16px;padding:24px;margin-bottom:30px}.strip div+div{border:0;border-top:1px solid #cdd4ed;padding-top:14px}.strip div{padding:0}.feature .grid{gap:18px}.actions a{padding:10px;font-size:13px}.actions{gap:6px}.hero .actions{margin-bottom:8px}#contact{padding:28px 18px}#contact>a{font-size:5vw}}
+</style></head>
+<body id="top">
+<header><a class="brand" href="#top"><span class="mark">RR</span> Ritesh Raj</a><nav><a href="#work">Projects</a><a class="exp" href="#experience">Experience</a><a href="#about">About</a><a class="pill" href="#contact">Contact ↗</a></nav></header>
+<main>
+<section class="hero"><div class="copy">
+<div class="meta"><i class="dot"></i>Open to opportunities</div>
+<h1>Ritesh Raj<span class="blue">.</span></h1>
+<div class="role">Machine Learning & Data Analytics</div>
+<p class="intro">I build Python applications that turn data into decisions, from adjusting traffic signals to spotting suspicious transactions.</p>
+<div class="actions"><a class="pill primary" href="#work">View projects <span>↓</span></a><a class="pill" href="https://github.com/valorious04">GitHub ↗</a><a class="pill" href="https://www.linkedin.com/in/ritesh-raj-b2b3b2234/">LinkedIn ↗</a></div>
+</div><div class="art"><canvas width="1250" height="1250" aria-hidden="true"></canvas></div></section>
+<aside class="strip"><div><b>Smart India Hackathon</b><span>2024 finalist · IIT Jammu</span></div><div><b>AWS Certified</b><span>Machine Learning Engineer – Associate</span><br><span>Solutions Architect – Associate</span></div><div><b>B.Tech · Class of 2027</b><span>Computer Science · Jabalpur, India</span></div></aside>
+<section class="block" id="work"><div class="heading"><h2>Selected projects</h2><a href="https://github.com/valorious04?tab=repositories">All repositories ↗</a></div>
+<div class="grid">
+<a class="card" href="https://github.com/valorious04/Traffic_Prototype"><div class="thumb" style="background:#dce7ff"><svg viewBox="0 0 360 220" aria-hidden="true"><g transform="rotate(-28 180 110)" fill="none"><path d="M-60 110H430M180 -120V330" stroke="#2247c8" stroke-width="86"/><path d="M-60 110H130M230 110H430M180 -120V60M180 160V330" stroke="white" stroke-dasharray="10 8"/><g stroke="#fff" stroke-width="10" stroke-dasharray="3 4"><path d="M123 73v74M237 73v74M143 53h74M143 167h74"/></g><path d="M65 90h29M278 131h29M159 195v27" stroke="#a1baff" stroke-width="15"/><path d="M200 7v25" stroke="#caff77" stroke-width="15"/><rect x="185" y="0" width="30" height="40" stroke="#caff77"/></g></svg></div>
+<small>Computer vision</small><h3>Smart traffic control <span>↗</span></h3><p>I used YOLOv8 and OpenCV to count vehicles in four lanes and adjust green-light duration based on traffic density.</p></a>
+<a class="card" href="https://github.com/valorious04/Fraud_Detection"><div class="thumb" style="background:#e8e2ff"><svg viewBox="0 0 360 220" aria-hidden="true"><defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#afa1db"/></pattern></defs><rect width="360" height="220" fill="url(#dots)"/><path d="M0 149L49 149 75 119 101 153 137 139 170 151 216 54 253 142 288 121 310 136H360" fill="none" stroke="#643bdc" stroke-width="4"/><g fill="#643bdc"><circle cx="216" cy="54" r="40" opacity=".1"/><circle cx="216" cy="54" r="25" opacity=".2"/><circle cx="216" cy="54" r="10" stroke="white" stroke-width="3"/></g></svg></div>
+<small>Machine learning</small><h3>Transaction fraud <span>↗</span></h3><p>I trained an XGBoost classifier on imbalanced transaction data and built a FastAPI service and Streamlit dashboard for predictions.</p></a>
+<a class="card" href="https://github.com/valorious04/logistics-data-analysis"><div class="thumb" style="background:#d6f2e6"><svg viewBox="0 0 360 220" aria-hidden="true"><g stroke="#b2dccc" stroke-width="3" fill="none" transform="rotate(30 180 110)"><path d="M-60 30H440M-60 95H440M-60 176H440M10 -100V300M85 -100V300M174 -100V300M240 -100V300M320 -100V300"/></g><path d="M55 156Q100 50 151 111T242 120L299 54" stroke="#08775d" stroke-width="4" stroke-dasharray="7 5" fill="none"/><g fill="#08775d" stroke="white" stroke-width="4"><circle cx="55" cy="156" r="11"/><circle cx="151" cy="111" r="11"/><circle cx="242" cy="120" r="11"/><circle cx="299" cy="54" r="15"/></g></svg></div>
+<small>Data analytics</small><h3>Logistics analysis <span>↗</span></h3><p>I used Pandas to measure delivery delays and freight costs, then explored route optimization with Google OR-Tools.</p></a>
+</div><article class="feature"><small>Project spotlight / Fraud detection</small><h3>How often does the model miss fraud or flag a legitimate payment?</h3>
+<div class="grid"><div><b>01 / Choose the inputs</b><p>I removed account identifiers and the existing fraud flag so the models had to use transaction features to make predictions.</p></div>
+<div><b>02 / Keep the test realistic</b><p>I applied SMOTE only to the training data. The test set kept its original mix of fraudulent and legitimate transactions.</p></div>
+<div><b>03 / Compare the errors</b><p>I compared Logistic Regression, Random Forest and XGBoost using fraud-class precision, recall and F1. Recall showed how much fraud each model caught. Precision showed how often its alerts were right.</p></div></div></article>
+<h3>More projects</h3>
+<details open><summary>Medibot · Multilingual assistant</summary><p>I built a Flask workflow that detects the user's language, translates the question, retrieves relevant text from Pinecone and returns a response in the original language. I used LangChain and sentence embeddings for retrieval.</p></details>
+<details><summary>Fake news detection · NLP</summary><p>I trained a support vector machine on vectorized news articles. The Streamlit app loads the saved model and vectorizer together so new articles go through the same preprocessing as the training data.</p><a href="https://github.com/valorious04/fake-news-detection">Explore the code ↗</a></details>
+<details><summary>Resume Pilot · Job matching</summary><p>I built FastAPI endpoints for parsing résumés and comparing them with job descriptions. The scoring system separates skills, experience, projects, education and certifications so applicants can see which sections affect their match.</p></details>
+</section>
+<section class="block bio" id="experience"><div><small>Experience</small><h2>Virtual job<br> simulations</h2></div><div>
+<div class="row"><small>June 2026 · Forage</small><h3>JPMorgan Chase · Quantitative Research</h3><p>I estimated natural gas prices between observation dates and used those estimates to value a storage contract. For the credit risk tasks, I modeled loan default probability and grouped FICO scores into risk bands.</p></div>
+<div class="row"><small>June 2025 · Forage</small><h3>Deloitte · Data Analytics</h3><p>I practiced investigating business questions with data and presenting findings through a dashboard.</p></div></div>
+</section>
+<section class="block bio" id="about"><div><small>About me</small><h2>From models to applications</h2></div><div><p>I'm Ritesh, a final-year B.Tech student at Gyan Ganga College of Technology in Jabalpur. I like working on the step after a model makes a prediction.</p>
+<p>In my traffic prototype, that meant turning vehicle counts into green-light timings. I marked a region for each lane, grouped traffic into low, medium and high density, and added a manual mode so an operator could take control.</p>
+<p>One question I want to explore next is how a signal controller should respond when a camera loses sight of vehicles or stops sending frames.</p></div></section>
+<section class="block bio"><h2>Technical skills</h2><div><div class="row"><h3>Programming & data</h3><div class="skills"><span>Python</span><span>SQL</span><span>MySQL</span><span>C++</span><span>Pandas</span><span>NumPy</span></div></div><div class="row"><h3>Machine learning & vision</h3><div class="skills"><span>scikit-learn</span><span>XGBoost</span><span>imbalanced-learn</span><span>OpenCV</span><span>YOLOv8</span></div></div><div class="row"><h3>Language applications</h3><div class="skills"><span>LangChain</span><span>Pinecone</span><span>Sentence Transformers</span></div></div><div class="row"><h3>APIs & deployment</h3><div class="skills"><span>FastAPI</span><span>Flask</span><span>Streamlit</span><span>AWS</span><span>Linux</span><span>Git</span></div></div></div></section>
+<section id="contact" class="block"><h2>Get in touch</h2><p>I'm looking for internships and graduate roles in machine learning and data analytics. If you're hiring or want to discuss a project, I'd love to hear from you.</p><a href="mailto:riteshraj2503@gmail.com">riteshraj2503@gmail.com ↗</a><div class="actions"><a class="pill" href="https://www.linkedin.com/in/ritesh-raj-b2b3b2234/">LinkedIn ↗</a><a class="pill" href="https://github.com/valorious04">GitHub ↗</a></div></section>
+</main><footer>© Ritesh Raj<a href="#top">Back to top ↑</a></footer>
+<script>
+// Sample a trefoil tube as a point cloud and project it onto the canvas.
+const ctx=document.querySelector('canvas').getContext('2d'),{sin,cos,PI}=Math;
+function curve(t){return [sin(t)+2*sin(2*t),cos(t)-2*cos(2*t),-sin(3*t)]}
+const points=[];
+for(let i=0;i<520;i++){
+ let t=i*2*PI/520,[x,y,z]=curve(t),[a,b,c]=curve(t+.001);
+ a-=x;b-=y;c-=z;
+ let d=Math.hypot(a,b),l=Math.hypot(d,c);
+ for(let j=0;j<80;j++){
+ let u=j*2*PI/80,r=.85+.14*cos(3*t),s=r*sin(u),q=r*cos(u);
+ let X=x+q*b/d+s*a*c/d/l,Y=y-q*a/d+s*b*c/d/l,Z=z-s*d/l;
+ let v=Y*.85-Z*.527,w=Y*.527+Z*.85;
+ points.push([625+150*(X*.94-v*.341),645+150*(X*.341+v*.94),w])
+ }}
+for(let [x,y,z] of points.sort((a,b)=>a[2]-b[2])){
+ ctx.fillStyle='rgba(22,65,235,'+(.62+.14*z)+')';
+ ctx.beginPath();ctx.arc(x,y,2.32+.32*z,0,2*PI);ctx.fill()
+}
+</script></body></html>
